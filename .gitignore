@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+*-doom1993.png
+*-doom1993.gif
+!examples/*-doom1993.png
